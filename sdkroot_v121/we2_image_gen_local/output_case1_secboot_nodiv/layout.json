@@ -1,0 +1,126 @@
+{
+    "header": {
+        "type": 2,
+        "version": 2,
+        "pid": "0x11223344",
+        "num_part": 8,
+        "output_folder": "output_case1_secboot_nodiv",
+        "flash_max_size": "0x800000"
+    },
+    "part_1": {
+        "key_name": "bootloader",
+        "pat_type": 0,
+        "img": "C:\\sdkroot_v121\\we2_image_gen_local\\output_case1_secboot_nodiv\\inter_files\\sign_formal_bootloader.bin",
+        "attribute": {
+            "att_format": "BLP",
+            "att_section_type": 0,
+            "att_secheadersize": "0x4AC"
+        },
+        "flash_addr": "0x15000",
+        "size": "0x16000",
+        "exec_addr": "0x34005000",
+        "crc": "0xAFD2"
+    },
+    "part_2": {
+        "key_name": "2nd_bootloader",
+        "pat_type": 1,
+        "img": "C:\\sdkroot_v121\\we2_image_gen_local\\output_case1_secboot_nodiv\\inter_files\\sign_formal_2nd_bootloader.bin",
+        "attribute": {
+            "att_format": "BLP",
+            "att_section_type": 0,
+            "att_secheadersize": "0x4AC"
+        },
+        "flash_addr": "0x1000",
+        "size": "0x14000",
+        "exec_addr": "0x3401F000",
+        "crc": "0x1F43"
+    },
+    "part_3": {
+        "key_name": "hx_memory_descriptor",
+        "pat_type": 2,
+        "img": "C:\\sdkroot_v121\\we2_image_gen_local\\output_case1_secboot_nodiv\\sign_formal_hx_layout.bin",
+        "attribute": {
+            "att_format": "BLP",
+            "att_section_type": 0,
+            "att_secheadersize": "0x4AC"
+        },
+        "flash_addr": "0x0",
+        "size": "0x1000",
+        "raw_size": "0x114",
+        "sec_size": "0x4AC",
+        "raw_align": "0x0",
+        "flash_align": "0xA40",
+        "exec_addr": "0x34000000",
+        "crc": "0x0"
+    },
+    "part_4": {
+        "key_name": "loader_config",
+        "pat_type": 14,
+        "img": "C:\\sdkroot_v121\\we2_image_gen_local\\output_case1_secboot_nodiv\\inter_files\\sign_formal_loader_config.bin",
+        "attribute": {
+            "att_format": "BLP",
+            "att_section_type": 0,
+            "att_secheadersize": "0x4AC"
+        },
+        "flash_addr": "0x2B000",
+        "size": "0x1000",
+        "exec_addr": "0x34000800",
+        "crc": "0x6067"
+    },
+    "part_5": {
+        "key_name": "cm55m_s_application",
+        "pat_type": 3,
+        "img": "C:\\sdkroot_v121\\we2_image_gen_local\\output_case1_secboot_nodiv\\inter_files\\sign_formal_cm55m_s_application_p1.img",
+        "attribute": {
+            "att_format": "BLP",
+            "att_section_type": 1,
+            "att_secheadersize": "0x548"
+        },
+        "flash_addr": "0x2C000",
+        "exec_addr": "0x10000000",
+        "size": "0x3B000",
+        "crc": "0xE533"
+    },
+    "part_6": {
+        "key_name": "cm55m_s_application",
+        "pat_type": 3,
+        "img": "C:\\sdkroot_v121\\we2_image_gen_local\\output_case1_secboot_nodiv\\inter_files\\sign_formal_cm55m_s_application_p2.img",
+        "attribute": {
+            "att_format": "BLP",
+            "att_section_type": 2,
+            "att_secheadersize": "0x514"
+        },
+        "flash_addr": "0x67000",
+        "exec_addr": "0x10032f88",
+        "size": "0x2000",
+        "crc": "0xFCEE"
+    },
+    "part_7": {
+        "key_name": "cm55m_s_application",
+        "pat_type": 65536,
+        "img": "C:\\sdkroot_v121\\we2_image_gen_local\\output_case1_secboot_nodiv\\inter_files\\raw_sec_cm55m_s_application_p3.img",
+        "attribute": {
+            "att_format": "RAW",
+            "att_section_type": 6,
+            "att_secheadersize": "0x4AC"
+        },
+        "flash_addr": "0x180000",
+        "exec_addr": "0x3a180000",
+        "size": "0x53000",
+        "crc": "0xCF12"
+    },
+    "part_8": {
+        "key_name": "cm55m_s_log_text",
+        "pat_type": 16,
+        "img": "C:\\sdkroot_v121\\we2_image_gen_local\\output_case1_secboot_nodiv\\inter_files\\sign_formal_cm55m_s_log_text.bin",
+        "attribute": {
+            "att_format": "BLP",
+            "att_section_type": 0,
+            "att_secheadersize": "0x4AC"
+        },
+        "flash_addr": "0x1FF000",
+        "size": "0x101000",
+        "exec_addr": "0x1FF000",
+        "crc": "0xFBD1"
+    }
+}

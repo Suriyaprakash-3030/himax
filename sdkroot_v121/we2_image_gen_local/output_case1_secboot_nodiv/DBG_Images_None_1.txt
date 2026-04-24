@@ -1,0 +1,1 @@
+D:\temp\test_SPI\HimaxWE2_SDK_1.2_SVN184173_test_SPI_Slave_20250418_abc\we2_image_gen_local\common\cfg\Loader_config.bin 0x34000800 0x3a04d4ac 0x0010000 0

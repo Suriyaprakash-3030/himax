@@ -1,0 +1,55 @@
+
+input_case1_secboot\WE2_CM55M_we2_evb_s.elf:     file format elf32-littlearm
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .table        000007c0  10000000  10000000  00001000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  1 .text         000327c0  100007c0  100007c0  000017c0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .algo         0007d000  3401f000  3401f000  0003d000  2**8
+                  ALLOC
+  3 .xdma_arena   0007bd24  3409c000  3409c000  0003d000  2**5
+                  ALLOC
+  4 .rodata       00006e60  30000000  30000000  00034000  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  5 .ARM.exidx    00000008  10032f80  10032f80  00033f80  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  6 .copy.table   0000000c  10032f88  10032f88  00033f88  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  7 .data         00001290  30006e60  30006e60  0003ae60  2**3
+                  CONTENTS, ALLOC, LOAD, DATA
+  8 .zero.table   00000008  10032f94  10032f94  00033f94  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  9 .bss          0001864c  30008100  30008100  0003c0f0  2**8
+                  ALLOC
+ 10 .noinit       00000000  3002074c  3002074c  00000000  2**2
+                  ALLOC
+ 11 .heap         00002004  3002074c  3002074c  0008f330  2**0
+                  CONTENTS
+ 12 .stack        00006000  3003a000  3003a000  00091334  2**0
+                  CONTENTS
+ 13 .model        00052330  3a180000  3a180000  0003d000  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 14 .ARM.attributes 0000003a  00000000  00000000  00097334  2**0
+                  CONTENTS, READONLY
+ 15 .comment      00000045  00000000  00000000  0009736e  2**0
+                  CONTENTS, READONLY
+ 16 .debug_line_str 000002b4  00000000  00000000  000973b3  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 17 .debug_info   0044b9ba  00000000  00000000  00097667  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 18 .debug_abbrev 0002b2b6  00000000  00000000  004e3021  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 19 .debug_loclists 000b0589  00000000  00000000  0050e2d7  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 20 .debug_aranges 00006368  00000000  00000000  005be860  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 21 .debug_rnglists 000198e5  00000000  00000000  005c4bc8  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 22 .debug_line   000ae3a7  00000000  00000000  005de4ad  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 23 .debug_str    00104b5e  00000000  00000000  0068c854  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 24 .debug_frame  00014bc0  00000000  00000000  007913b4  2**2
+                  CONTENTS, READONLY, DEBUGGING, OCTETS

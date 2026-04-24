@@ -1,0 +1,11 @@
+app/scenario_app/app_api/src/hm0360_mipi/app_cisdp_cfg.c:115:12:priv_sensor_common_init.isra	8	static
+app/scenario_app/app_api/src/hm0360_mipi/app_cisdp_cfg.c:107:5:app_cisdp_datapath_init	32	static
+app/scenario_app/app_api/src/hm0360_mipi/app_cisdp_cfg.c:190:5:app_cisdp_sensor_init	16	static
+app/scenario_app/app_api/src/hm0360_mipi/app_cisdp_cfg.c:207:5:app_cisdp_sensor_init_passthru	48	static
+app/scenario_app/app_api/src/hm0360_mipi/app_cisdp_cfg.c:229:6:app_cisdp_sensor_start	8	static
+app/scenario_app/app_api/src/hm0360_mipi/app_cisdp_cfg.c:271:6:app_cisdp_sensor_start_AOS	8	static
+app/scenario_app/app_api/src/hm0360_mipi/app_cisdp_cfg.c:293:6:app_cisdp_sensor_stop	8	static
+app/scenario_app/app_api/src/hm0360_mipi/app_cisdp_cfg.c:332:6:hm0360_mono_cis_strobe_on	8	static
+app/scenario_app/app_api/src/hm0360_mipi/app_cisdp_cfg.c:348:6:hm0360_mono_cis_strobe_off	8	static
+app/scenario_app/app_api/src/hm0360_mipi/app_cisdp_cfg.c:367:6:hm0360_mono_cis_enter_sleep1	8	static
+app/scenario_app/app_api/src/hm0360_mipi/app_cisdp_cfg.c:380:6:hm0360_mono_cis_xSleep	8	static

@@ -1,0 +1,4 @@
+C:\sdkroot_v121\we2_image_gen_local\output_case1_secboot_nodiv\inter_files\cm55m_s_application_p1_s1.img 0x10000000 0x3a02c548 0x0010000 0
+C:\sdkroot_v121\we2_image_gen_local\output_case1_secboot_nodiv\inter_files\cm55m_s_application_p1_s2.img 0x100007c0 0x3a02cd08 0x0010000 0
+C:\sdkroot_v121\we2_image_gen_local\output_case1_secboot_nodiv\inter_files\cm55m_s_application_p1_s3.img 0x30000000 0x3a05f4c8 0x0010000 0
+C:\sdkroot_v121\we2_image_gen_local\output_case1_secboot_nodiv\inter_files\cm55m_s_application_p1_s4.img 0x10032f80 0x3a066328 0x0010000 0
